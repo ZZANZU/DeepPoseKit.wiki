@@ -1,0 +1,3 @@
+- example1/step1_create_annotation_set.ipynb
+- annotation을 위해서는 csv 또는 xlsx 형식의 스켈레톤 키포인트 정보가 담긴 파일이 필요함
+- 강아지의 경우 key point를 어디로 해야할지 고민 👉🏻 [논문](https://arxiv.org/pdf/1908.05806.pdf)을 참고해보자
